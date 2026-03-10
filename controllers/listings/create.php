@@ -1,4 +1,3 @@
 <?php 
 
-
-echo 'create listing page';
+loadView('listings/create');
